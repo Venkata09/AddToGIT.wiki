@@ -1,26 +1,26 @@
 
-____________________________________________________________________________________________________________________
+**____________________________________________________________________________________________________________________**
 
 
-After there are any modifications for the 
+**After there are any modifications for the **
 
-$ git add .
-$ git commit -m "Later COmmit"
+**$ git add .**
+**$ git commit -m "Later COmmit"**
 
-$ git pull origin master
-$ git push origin master
-
-
-
-____________________________________________________________________________________________________________________
-
-If You are inserting a brand new REPO.
+**$ git pull origin master**
+**$ git push origin master**
 
 
 
-git init
-git add .
-git commit -m "First commit"
-git remote add origin remote repository URL
-git remote -v
-git push origin master
+**____________________________________________________________________________________________________________________**
+
+**If You are inserting a brand new REPO.**
+
+
+
+**git init**
+**git add .**
+**git commit -m "First commit"**
+**git remote add origin remote repository URL**
+**git remote -v**
+**git push origin master**
