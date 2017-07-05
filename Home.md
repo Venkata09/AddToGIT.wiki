@@ -24,3 +24,8 @@
 **git remote add origin remote repository URL**
 **git remote -v**
 **git push origin master**
+
+To evade the SSL Certificate error. 
+
+git config http.sslVerify false
+
