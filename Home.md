@@ -29,3 +29,9 @@ To evade the SSL Certificate error.
 
 git config http.sslVerify false
 
+
+For formatting the GIT Page follow this.
+
+https://guides.github.com/features/mastering-markdown/
+
+
