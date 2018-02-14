@@ -49,12 +49,12 @@ Lessons's learned.
 
 2. Remove the directory only from the repository
 
-**# $ git rm -r --cached .idea**
+# **$ git rm -r --cached .idea**
 
 3. Send the change forward
 
-**# $ git add .gitignore**
-**# $ git commit -m 'untracking .idea'**
-**# $ git push origin master**
+# **$ git add .gitignore**
+# **$ git commit -m 'untracking .idea'**
+# **$ git push origin master**
 
 
