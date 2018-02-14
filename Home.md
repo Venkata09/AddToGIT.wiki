@@ -35,3 +35,26 @@ For formatting the GIT Page follow this.
 https://guides.github.com/features/mastering-markdown/
 
 
+
+
+
+There are the couple of commands to make sure you are not checking-in .idea folder. 
+
+Lessons's learned. 
+
+
+1. Add .idea directory to the list of ignored files
+
+# **$ echo '.idea' >> .gitignore**
+
+2. Remove the directory only from the repository
+
+**# $ git rm -r --cached .idea**
+
+3. Send the change forward
+
+**# $ git add .gitignore**
+**# $ git commit -m 'untracking .idea'**
+**# $ git push origin master**
+
+
