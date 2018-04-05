@@ -58,3 +58,8 @@ Lessons's learned.
 # **$ git push origin master**
 
 
+
+If there are any kind of LOCAL changes that I need to commit ===>
+Use this one ==> 
+$ git reset --hard HEAD~1
+
