@@ -68,3 +68,26 @@ Use this one ==>
 
 ** $ git reset --hard HEAD~1 **
 
+
+
+First, let's find out what your remote's name was:
+$ git remote
+origin
+
+Now, let's find out a bit more information about your remote:
+$ git remote show origin
+* remote origin
+...
+... yadda yadda yadda
+...
+
+to remove the ORIGIN 
+
+$ git remote rm origin
+
+
+To add a new remote:
+Code:
+$ git remote add origin path_to_new_remote
+
+
