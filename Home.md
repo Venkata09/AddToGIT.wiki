@@ -100,6 +100,8 @@ $ git remote add origin path_to_new_remote
   500  git push origin master
   501  git pull origin master
 
+# This is used for the first time to create the PRIVATE working REPO. 
+
 # **  502  git checkout -b private_work**
 
 # To go to the specific GIT repository. 
