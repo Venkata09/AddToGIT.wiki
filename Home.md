@@ -99,13 +99,17 @@ $ git remote add origin path_to_new_remote
 
   500  git push origin master
   501  git pull origin master
-**  502  git checkout -b private_work**
-**  512  git push -u privates private_work**
-  513  git add .
-  514  git commit -m 'System Design Prep'
-  515  git push -u privates private_work
-  516  :history
-  517  history
+
+# **  502  git checkout -b private_work**
+
+# To go to the specific GIT repository. 
+
+# ** git checkout private_work **
+
+Once you are in that repo... You check in the changes with the below command. 
+
+# **  512  git push -u privates private_work**
+
 
 
 
